@@ -4,12 +4,13 @@ This project aims to analyze the online retail sales data from Kaggle's "Online 
 
 ## Data Source
 
-*   Kaggle Dataset: [https://www.kaggle.com/datasets/veeva/online-retail](https://www.kaggle.com/datasets/veeva/online-retail)
+* Kaggle Dataset: [https://www.kaggle.com/datasets/veeva/online-retail](https://www.kaggle.com/datasets/veeva/online-retail)
 
 ## Technologies Used
 
-*   Python
-*   Pandas
-*   dbt
-*   Snowflake
-*   Airflow
+* Python (numpy, pandas)
+* Pandas
+* dbt
+* Snowflake
+* Airflow
+
