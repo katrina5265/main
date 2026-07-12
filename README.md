@@ -9,8 +9,8 @@ This project aims to analyze the online retail sales data from Kaggle's "Online 
 ## Technologies Used
 
 * Python (numpy, pandas)
-* Pandas
 * dbt
 * Snowflake
 * Airflow
+* Databricks
 
