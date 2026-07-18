@@ -13,4 +13,5 @@ This project aims to analyze the online retail sales data from Kaggle's "Online 
 * Snowflake
 * Airflow
 * Databricks
+* Jupyter Notebook
 
